@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Join the annual TechVerse 2025 Conference to explore the future of technology with keynotes, workshops, and networking opportunities. Register now!"
+    />
+    <link rel="icon" href="icons8-events-64.png" />
+    <title>TechVerse 2025 Conference</title>
+  </head>
+  <body>
+    <header>
+      <h1>TechVerse 2025 Conference</h1>
+      <img src="event.png" alt="TechVerse 2025" width="500px" />
+    </header>
+    <nav>
+      <ui>
+        <li><a href="">about</a></li>
+        <li><a href=""></a>Contact</li>
+        <li><a href=""></a>Speakers</li>
+        <li><a href=""></a>Registration</li>
+      </ui>
+    </nav>
+    <footer>
+      <a href="#top">Back to Top</a>
+    </footer>
+    <section>
+      <h1>TechVerse 2025 Conference</h1>
+      <h2>about TechVerse</h2>
+      <p>
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Culpa neque
+        nesciunt eius maxime harum, aliquid consectetur! Blanditiis cumque amet
+        placeat eum hic debitis quam sapiente cupiditate, harum, architecto,
+        earum delectus.
+      </p>
+      <blockquote>
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Architecto
+        quaerat quo illo consectetur commodi numquam asperiores temporibus odio.
+        Ipsam provident, hic eaque blanditiis culpa obcaecati dolorum! Debitis
+        fuga molestiae ipsam.
+      </blockquote>
+      <h3>key topics</h3>
+      <ul>
+        <li>AI</li>
+        <li>Cybersecurity</li>
+        <li>web_development</li>
+      </ul>
+      <ol type="I">
+        <li>linux</li>
+        <li>python</li>
+        <li>pentration testing</li>
+      </ol>
+    </section>
+    <section id="speakers">
+      <h1>Speaker Table</h1>
+      <table border="1">
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Title</th>
+            <th>Topic</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Dr. Alice Smith</td>
+            <td>AI Researcher</td>
+            <td>Ethical AI</td>
+          </tr>
+          <tr>
+            <td>Mr. John Lee</td>
+            <td>Cybersecurity Expert</td>
+            <td>Future of Digital Security</td>
+          </tr>
+          <tr>
+            <td>Ms. Maria Gonzalez</td>
+            <td>Blockchain Developer</td>
+            <td>Decentralized Finance</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+    <section>
+      <h2>previous year’s highlights</h2>
+      <iframe
+        width="560"
+        height="315"
+        src="https://www.youtube.com/embed/F_0rS5DDi3M?si=rYuaDxVSsXsrM5IY"
+        title="YouTube video player"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen
+      ></iframe>
+      <audio controls>
+        <source src="mouse-click-153941.mp3" />
+      </audio>
+      <figure>
+        <img src="event.png" alt="A glimpse into TechVerse 2025" />
+        <figcaption>
+          Get ready for the future of technology at TechVerse 2025!
+        </figcaption>
+      </figure>
+    </section>
+    <section id="registration">
+      <h2>Register Now</h2>
+      <form method="GET">
+        <div>
+          <label for="name">Full Name:</label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            required
+            aria-label="Full Name"
+            placeholder="Enter your full name"
+          />
+        </div>
+        <div>
+          <label for="email">Email:</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            required
+            aria-label="Email Address"
+            placeholder="example@email.com"
+          />
+        </div>
+        <div>
+          <label for="dob">Date of Birth:</label>
+          <input
+            type="date"
+            id="dob"
+            name="dob"
+            required
+            aria-label="Date of Birth"
+          />
+        </div>
+        <div>
+          <label>Gender:</label>
+          <input
+            type="radio"
+            id="male"
+            name="gender"
+            value="male"
+            required
+            aria-label="Male"
+          />
+          <label for="male">Male</label>
+          <input
+            type="radio"
+            id="female"
+            name="gender"
+            value="female"
+            required
+            aria-label="Female"
+          />
+          <label for="female">Female</label>
+        </div>
+        <div>
+          <label>Interests:</label>
+          <input
+            type="checkbox"
+            id="tech"
+            name="interest"
+            value="technology"
+            aria-label="Technology"
+          />
+          <label for="tech">Technology</label>
+          <input
+            type="checkbox"
+            id="ai"
+            name="interest"
+            value="ai"
+            aria-label="AI"
+          />
+          <label for="ai">AI</label>
+        </div>
+
+        <div>
+          <label for="country">Country:</label>
+          <select
+            id="country"
+            name="country"
+            required
+            aria-label="Select your country"
+          >
+            <option value="">-- Select Country --</option>
+            <option value="eg">Egypt</option>
+            <option value="us">USA</option>
+            <option value="uk">UK</option>
+          </select>
+        </div>
+        <div>
+          <label for="message">Why do you want to join?</label>
+          <textarea
+            id="message"
+            name="message"
+            rows="4"
+            cols="40"
+            aria-label="Message"
+            placeholder="Write here..."
+          ></textarea>
+        </div>
+        <div>
+          <button type="submit" aria-label="Submit registration form">
+            Submit
+          </button>
+        </div>
+      </form>
+    </section>
+    <footer>
+      <p>&copy; 2025 TechVerse. All rights reserved.</p>
+      <address>
+        Email: <a href="mailto:info@techverse.com">info@techverse.com</a><br />
+        Phone: +20 100 123 4567<br />
+        Location: Cairo, Egypt
+      </address>
+      <p>
+        Follow us:
+        <a
+          href="https://facebook.com/techverse"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Facebook</a
+        >
+        |
+        <a
+          href="https://twitter.com/techverse"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Twitter</a
+        >
+        |
+        <a
+          href="https://instagram.com/techverse"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Instagram</a
+        >
+      </p>
+    </footer>
+  </body>
+</html>
